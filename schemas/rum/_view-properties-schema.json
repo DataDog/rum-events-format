@@ -405,6 +405,11 @@
           "type": "boolean",
           "description": "Whether this session has been sampled for replay",
           "readOnly": true
+        },
+        "has_webdriver_automation": {
+          "type": "boolean",
+          "description": "Whether the browser is controlled by an automation tool (navigator.webdriver is true)",
+          "readOnly": true
         }
       },
       "readOnly": true
