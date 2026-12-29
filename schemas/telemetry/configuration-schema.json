@@ -372,6 +372,11 @@
                   "description": "Whether the client has provided a list of first party hosts",
                   "readOnly": false
                 },
+                "use_disallow_list": {
+                  "type": "boolean",
+                  "description": "Whether the client has provided a list of URL patterns to exclude from resource tracking",
+                  "readOnly": false
+                },
                 "initialization_type": {
                   "type": "string",
                   "description": "The type of initialization the SDK used, in case multiple are supported",

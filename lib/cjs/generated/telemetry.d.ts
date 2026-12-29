@@ -348,6 +348,10 @@ export type TelemetryConfigurationEvent = CommonTelemetryProperties & {
              */
             use_first_party_hosts?: boolean;
             /**
+             * Whether the client has provided a list of URL patterns to exclude from resource tracking
+             */
+            use_disallow_list?: boolean;
+            /**
              * The type of initialization the SDK used, in case multiple are supported
              */
             initialization_type?: string;
